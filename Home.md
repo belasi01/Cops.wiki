@@ -34,3 +34,29 @@ Next you will create one subfolder for the COPS data and one for the IOPs.
 **./L2/20150606_StationP1/IOPs/**
 
 Next, simply copy your raw files for that station in the appropriate subfolder. It takes some time to organize at first but is easy to retrieve the data later (even many years later). An example is given on the next figure \ref{FolderStructure}.
+
+
+# The COPS data processing 
+
+## Preparation
+
+In the field, we always document the deployement operations in a log sheet. Make sure you have this log sheet in hand before starting. This will save you a lot a time. In fact, it is common that a bad profile was recorded in the field for any reason. For example: 
+
+* The reference sensor (Ed0) was shaded during the profile or the profiler went below the boat;
+* The profile was started too late and the top layer were missed;
+* The operator start a profile but the boat start to move, draggind the instrument at the surface while recording;
+* The acquisition was stated accidentally during the upcast;
+* etc. 
+
+Normally this kind of problem should be logged and the data can be discarded before trying to process them. Usually, we don't have time on the boat to delete the data.  
+
+The log file should also provide insight about the profile quality. This can really help when it is the time to quality control the data.
+
+## Installation of the Cops package
+
+As any other package available on GitHub, the installation is straitforward using the `devools` package utilities, i.e.: 
+
+```{r, eval=FALSE}
+devtools::install_github("belasi01/Cops")
+
+```
