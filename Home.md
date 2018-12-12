@@ -60,3 +60,11 @@ As any other package available on GitHub, the installation is straitforward usin
 devtools::install_github("belasi01/Cops")
 
 ```
+
+This will install the binaries and all the dependencies, which can take some times. 
+
+To install the full code sources, you can also "clone" the package in a local folder. You have to create a "New project..." from the file menu and choose the "Version Control" project type, and then choose "Git" option. Next you have to indicate the full path of the R package repository on GitHub, as illustrate below. 
+
+```{r git, echo=FALSE, fig.cap="Clone the package from GitHub to have a full access to source code.", out.width = '50%'}
+knitr::include_graphics("/Users/simonbelanger/OneDrive - UQAR/Cours/R_Optical_Packages_Workshop/git.pdf")
+```
